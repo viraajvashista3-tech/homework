@@ -1,0 +1,21 @@
+
+import random
+import turtle
+list = ["red","blue","green","orange","purple","black","white","yellow"]
+turtle.Screen().bgcolor(random.choice(list))
+turtle.Screen().setup(900,900)
+t = turtle.Turtle()
+t.speed(0)
+t.color(random.choice(list))
+distance = 1
+angle = 30
+
+for i in range(1000):
+    t.forward(distance)
+    t.right(angle)
+    distance += 1
+    if distance%30 == 0:
+        t.color(random.choice(list))
+        turtle.Screen().bgcolor(random.choice(list))
+
+turtle.done()
